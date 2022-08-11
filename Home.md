@@ -10,12 +10,14 @@
 
 ## Por quê Refatorar?
 * O intuito de utilizarmos a refatoração consiste na melhora do entendimento do código para outros desenvolvedores. Assim, caso seja necessário realizar alguma manutenção do código, outro desenvolvedor conseguirá ler o código com mais clareza, otimizando o tempo gasto na resolução do problema. 
-*
+
 
 ***
 
 
 ## Quando Refatorar?
+Quando seu código estiver com cheirinho.
+
 
 ***
 
