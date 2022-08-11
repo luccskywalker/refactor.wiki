@@ -18,10 +18,19 @@
 ## Quando Refatorar?
 Quando seu código estiver com cheirinho.
 
+*Exemplos:
+* * Repetição de Código
+* * Funções Extremamente Longas
+* * (Quando alterações em classes e funções implicam em modificações em outros lugares)
+* * Excesso  de Comentários
+* * Código não utilizado.
+* * Quantidade grande de Parâmetros das Funções
 
+Quanto mais tempo se leva para refatorar, pior fica a execução de uma eventual manutenção.
+> Metáfora da cozinha: se sua cozinha estiver suja e bagunçada, mesmo sendo possível cozinhar, chegará um ponto que será inviável, necessitando organizar os alimentos e a louça antes de cozinhar novamente. O mesmo acontece com o código, se ele ficar bagunçado, a tendência é que ele piore , acumulando complexidade, resultando em uma situação que nem mesmo o próprio desenvolvedor saberá onde inserir uma função nova ou corrigir algum bug que por ventura possa aparecer.
 ***
 
 
 ## Como Refatorar?
-
+Categorias das receitas de refatoração, com base nos cheiros. 
 ***
