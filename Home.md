@@ -1,4 +1,4 @@
-# Projeto voltado para o aprendizado de conteúdos relacionados a refatoração. 
+# Projeto voltado para o aprendizado de conteúdos relacionados a refatoração
 
 ## O que é Refatoração?
 
@@ -43,5 +43,5 @@ Para que a refatoração ocorra são necessários:
 
 
 ## Técnicas de Refatoração
-[texty](https://github.com/luccskywalker/refactor/wiki/M%C3%A9todos-de-Codifica%C3%A7%C3%A3o)
+[Métodos de Codificação](https://github.com/luccskywalker/refactor/wiki/M%C3%A9todos-de-Codifica%C3%A7%C3%A3o)
 
