@@ -18,7 +18,7 @@
 ## Quando Refatorar?
 Quando seu código estiver com "cheirinho" de problema ou de complicação.
 
-*Exemplos:
+Exemplos:
 * * Repetição de Código
 * * Funções Extremamente Longas
 * * (Quando alterações em classes e funções implicam em modificações em outros lugares)
