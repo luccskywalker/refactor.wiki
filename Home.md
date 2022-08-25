@@ -43,5 +43,5 @@ Para que a refatoração ocorra são necessários:
 
 
 ## Técnicas de Refatoração
-testy
+[texty](https://github.com/luccskywalker/refactor/wiki/M%C3%A9todos-de-Codifica%C3%A7%C3%A3o)
 
