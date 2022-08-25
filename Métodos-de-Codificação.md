@@ -1,5 +1,7 @@
 A maior parte das refatorações são dedicadas a codificação mais apropriadas de métodos . Em sua maioria, métodos excessivamente longos são a raiz do problema. Os caprichos nesses métodos mascaram a lógica de execução, tornando-os muito difíceis de entender para aplicar mudanças no código-fonte.
 
+***
+
 ### Método de Extração
 **Problema**: você tem um fragmento de código que pode ser agrupado.
 ```
@@ -25,6 +27,8 @@ printDetails(outstanding: number): void {
 }
 ```
 
+***
+
 ### Método de Internalização
 **Problema**: quando um um corpo de método é mais óbvio que o próprio método, use esta técnica.
 ```
@@ -48,6 +52,8 @@ class PizzaDelivery {
   }
 }
 ```
+
+***
 
 ### Extrair Variável
 **Problema**: você tem uma expressão difícil de entender.
@@ -75,6 +81,8 @@ renderBanner(): void {
 }
 ```
 
+***
+
 ### Variável Temporária em Linha
 **Problema**: você tem uma variável temporária à qual é atribuído o resultado de uma expressão simples e nada mais.
 ```
@@ -90,6 +98,8 @@ hasDiscount(order: Order): boolean {
   return order.basePrice() > 1000;
 }
 ```
+
+***
 
 ### Substituir Variável Temporária por Consulta
 **Problema**: você coloca o resultado de uma expressão em uma variável local para uso posterior no seu código.
@@ -122,6 +132,8 @@ basePrice(): number {
 }
 ```
 
+***
+
 ### Dividir Variável Temporária
 **Problema**: você tem uma variável local usada para armazenar vários valores intermediários dentro de um método (exceto para variáveis de ciclo).
 ```
@@ -138,6 +150,8 @@ console.log(perimeter);
 const area = height * width;
 console.log(area);
 ```
+
+***
 
 ### Remover Atribuições a Parâmetros
 **Problema**:  algum valor é atribuído a um parâmetro dentro do corpo do método.
@@ -160,6 +174,8 @@ discount(inputVal: number, quantity: number): number {
   // ...
 }
 ```
+
+***
 
 ### Substituir Método por Objeto de Método
 **Problema**: você tem um método longo no qual variáveis locais estão tão entrelaçadas que não é possível aplicar o Método de Extração.
@@ -199,6 +215,8 @@ class PriceCalculator {
   }
 }
 ```
+
+***
 
 ### Algoritmo Substituto
 **Problema**: substituir um algoritmo existente por um novo.
