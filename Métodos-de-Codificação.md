@@ -1,5 +1,7 @@
 A maior parte das refatorações são dedicadas à codificação mais apropriadas de métodos . Em sua maioria, métodos excessivamente longos são a raiz do problema. Os caprichos nesses métodos mascaram a lógica de execução, tornando-os muito difíceis de entender para aplicar mudanças no código-fonte.
 
+***
+
 ## Método de Extração
 **Problema**: você tem um fragmento de código que pode ser agrupado.
 ```
@@ -24,6 +26,8 @@ printDetails(outstanding: number): void {
   console.log("amount: " + outstanding);
 }
 ```
+
+***
 
 ## Método de Internalização
 **Problema**: quando um um corpo de método é mais óbvio que o próprio método, use esta técnica.
