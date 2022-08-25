@@ -43,7 +43,7 @@ Para que a refatoração ocorra são necessários:
 
 
 ## Técnicas de Refatoração
-[Métodos de Codificação](https://github.com/luccskywalker/refactor/wiki/M%C3%A9todos-de-Codifica%C3%A7%C3%A3o): A maior parte das refatorações são dedicadas à codificação mais apropriadas de métodos . Em sua maioria, métodos excessivamente longos são a raiz do problema. Os caprichos nesses métodos mascaram a lógica de execução, tornando-os muito difíceis de entender para aplicar mudanças no código-fonte.
+[Métodos de Codificação](https://github.com/luccskywalker/refactor/wiki/M%C3%A9todos-de-Codifica%C3%A7%C3%A3o): A maior parte das refatorações são dedicadas à codificação mais apropriada de métodos . Em sua maioria, métodos excessivamente longos são a raiz do problema. Os caprichos nesses métodos mascaram a lógica de execução, tornando-os muito difíceis de entender para aplicar mudanças no código-fonte.
 - [Método de Extração](https://github.com/luccskywalker/refactor/wiki/M%C3%A9todos-de-Codifica%C3%A7%C3%A3o#m%C3%A9todo-de-extra%C3%A7%C3%A3o)
 - [Método de Internalização](https://github.com/luccskywalker/refactor/wiki/M%C3%A9todos-de-Codifica%C3%A7%C3%A3o#m%C3%A9todo-de-internaliza%C3%A7%C3%A3o)
 - [Extrair Variável](https://github.com/luccskywalker/refactor/wiki/M%C3%A9todos-de-Codifica%C3%A7%C3%A3o#extrair-vari%C3%A1vel)
