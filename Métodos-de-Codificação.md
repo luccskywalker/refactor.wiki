@@ -2,7 +2,7 @@ A maior parte das refatorações são dedicadas à codificação mais apropriada
 
 ***
 
-### Método de Extração
+## Método de Extração
 **Problema**: você tem um fragmento de código que pode ser agrupado.
 ```
 printOwing(): void {
@@ -29,7 +29,7 @@ printDetails(outstanding: number): void {
 
 ***
 
-### Método de Internalização
+## Método de Internalização
 **Problema**: quando um um corpo de método é mais óbvio que o próprio método, use esta técnica.
 ```
 class PizzaDelivery {
