@@ -55,7 +55,7 @@ class PizzaDelivery {
 
 ***
 
-### Extrair Variável
+## Extrair Variável
 **Problema**: você tem uma expressão difícil de entender.
 ```
 renderBanner(): void {
@@ -83,7 +83,7 @@ renderBanner(): void {
 
 ***
 
-### Variável Temporária em Linha
+## Variável Temporária em Linha
 **Problema**: você tem uma variável temporária à qual é atribuído o resultado de uma expressão simples e nada mais.
 ```
 hasDiscount(order: Order): boolean {
@@ -101,7 +101,7 @@ hasDiscount(order: Order): boolean {
 
 ***
 
-### Substituir Variável Temporária por Consulta
+## Substituir Variável Temporária por Consulta
 **Problema**: você coloca o resultado de uma expressão em uma variável local para uso posterior no seu código.
 ```
  calculateTotal(): number {
@@ -134,7 +134,7 @@ basePrice(): number {
 
 ***
 
-### Dividir Variável Temporária
+## Dividir Variável Temporária
 **Problema**: você tem uma variável local usada para armazenar vários valores intermediários dentro de um método (exceto para variáveis de ciclo).
 ```
 let temp = 2 * (height + width);
@@ -153,7 +153,7 @@ console.log(area);
 
 ***
 
-### Remover Atribuições a Parâmetros
+## Remover Atribuições a Parâmetros
 **Problema**:  algum valor é atribuído a um parâmetro dentro do corpo do método.
 ```
 discount(inputVal: number, quantity: number): number {
@@ -177,7 +177,7 @@ discount(inputVal: number, quantity: number): number {
 
 ***
 
-### Substituir Método por Objeto de Método
+## Substituir Método por Objeto de Método
 **Problema**: você tem um método longo no qual variáveis locais estão tão entrelaçadas que não é possível aplicar o Método de Extração.
 ```
 class Order {
@@ -218,7 +218,7 @@ class PriceCalculator {
 
 ***
 
-### Algoritmo Substituto
+## Algoritmo Substituto
 **Problema**: substituir um algoritmo existente por um novo.
 ```
 foundPerson(people: string[]): string{
