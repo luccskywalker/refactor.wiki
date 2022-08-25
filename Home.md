@@ -32,10 +32,8 @@ Quanto mais tempo se leva para refatorar, pior fica a execução de uma eventual
 
 
 ## Como Refatorar?
-Categorias das receitas de refatoração, com base nos cheiros. 
-***
 
-Para que a refatoração ocorra são necessários:
+Para que a refatoração ocorra bem são necessários:
 - Planejar alterações atômicas, ou seja, cada refatoração é um ajuste sobre algo específico, fazendo uma mudança de menor escopo. Isso pode ser bastante útil caso um ajuste não funcione corretamente, tendo de ser descartado, enquanto os demais ajustes continuam sendo reaproveitáveis.
 - O código deve estar (e continuar) limpo, seguindo práticas de [Clean Code](https://github.com/Brisanet/typescript/blob/main/docs/Style%20Guide.md), onde o código naturalmente é de fácil compreensão e sem funções repetidas ou desnecessárias.
 - Não deve haver desenvolvimento de novas features. É interessante separar estes processos, visto que cada um tem uma finalidade diferente. Novas features adicionam ou alteram funções e comportamentos do sistema, enquanto a refatoração é focada na legibilidade e manutenção do código-fonte.
