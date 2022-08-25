@@ -16,7 +16,7 @@
 
 
 ## Quando Refatorar?
-Quando seu código estiver com cheirinho.
+Quando seu código estiver com "cheirinho" de problema ou complicação.
 
 *Exemplos:
 * * Repetição de Código
