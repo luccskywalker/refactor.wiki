@@ -13,7 +13,7 @@ else {
 ```
 
 
-**Solução**: Decompose the complicated parts of the conditional into separate methods: the condition, then and else. Decomponha as partes complicadas da condicional em métodos separados: a condição, então e senão (`else`).
+**Solução**: Decomponha as partes complicadas da condicional em métodos separados: a condição, então e senão (`else`).
 ```
 if (isSummer(date)) {
   charge = summerCharge(quantity);
