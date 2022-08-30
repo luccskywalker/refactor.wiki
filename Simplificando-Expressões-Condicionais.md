@@ -79,3 +79,9 @@ else {
 }
 send();
 ```
+
+## Remover 'Flags' de Controle
+
+**Problema**: Você tem uma variável do tipo boolean que age como uma 'flag' ou chave de controle para múltiplas expressões 'booleanas'.
+
+**Solução**: Ao invés da variável, use `break`, `continue` e `return`.
