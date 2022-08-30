@@ -1,6 +1,6 @@
 Condicionais tendem a ficarem cada vez mais complicadas em suas lógicas com o decorrer do tempo, e ainda existem mais técnicas para combater isto também.
 
-## Condição de Decomposição
+## Decomposição de Condicional
 
 **Problema**: Você tem uma condicional complexa (`if-then/else` ou `switch`).
 ```
