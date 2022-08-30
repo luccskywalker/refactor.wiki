@@ -23,7 +23,7 @@ else {
 }
 ```
 
-## Consolidando Expressões Condicionais
+## Consolidar Expressões Condicionais
 
 **Problema**: Você tem múltiplas condicionais que levam ao mesmo resultado ou ação.
 ```
@@ -52,4 +52,30 @@ disabilityAmount(): number {
   // Compute the disability amount.
   // ...
 }
+```
+
+## Consolidar Fragmentos Duplicados na Condicional
+
+**Problema**: Código idêntico pode ser encontrado em todas as partes de uma condicional.
+```
+if (isSpecialDeal()) {
+  total = price * 0.95;
+  send();
+}
+else {
+  total = price * 0.98;
+  send();
+}
+```
+
+
+**Solução**: Mova estes fragmentos repetitivos para fora do escopo da condicional.
+```
+if (isSpecialDeal()) {
+  total = price * 0.95;
+}
+else {
+  total = price * 0.98;
+}
+send();
 ```
