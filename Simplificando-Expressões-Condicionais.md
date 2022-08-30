@@ -22,3 +22,34 @@ else {
   charge = winterCharge(quantity);
 }
 ```
+
+## Consolidando Expressões Condicionais
+
+**Problema**: Você tem múltiplas condicionais que levam ao mesmo resultado ou ação.
+```
+disabilityAmount(): number {
+  if (seniority < 2) {
+    return 0;
+  }
+  if (monthsDisabled > 12) {
+    return 0;
+  }
+  if (isPartTime) {
+    return 0;
+  }
+  // Compute the disability amount.
+  // ...
+}
+```
+
+
+**Solução**: Consolide todas estas condicionais em uma única expressão.
+```
+disabilityAmount(): number {
+  if (isNotEligibleForDisability()) {
+    return 0;
+  }
+  // Compute the disability amount.
+  // ...
+}
+```
