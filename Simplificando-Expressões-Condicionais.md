@@ -1,4 +1,4 @@
-Condicionais tendem a ficarem cada vez mais complicadas em suas lógicas com o decorrer do tempo, e ainda existem mais técnicas para combater isto também.
+As lógica na construção de algumas condicionais tendem a ficarem cada vez mais complicadas com o decorrer do tempo, por isso existem algumas técnicas de refatoração para combater isto.
 
 ## Decomposição de Condicional
 
@@ -11,7 +11,6 @@ else {
   charge = quantity * summerRate;
 }
 ```
-
 
 **Solução**: Decomponha as partes complicadas da condicional em métodos separados: a condição, então e senão (`else`).
 ```
