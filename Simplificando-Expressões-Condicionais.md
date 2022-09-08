@@ -1,4 +1,4 @@
-A lógica na construção de algumas condicionais tendem a ficarem cada vez mais complicadas com o decorrer do tempo, por isso existem algumas técnicas de refatoração para combater isto.
+A lógica na construção de algumas condicionais tendem a ficarem cada vez mais complicadas com o decorrer do tempo, logo existem algumas técnicas de refatoração para combater isto.
 
 ## Decomposição de Condicional
 
