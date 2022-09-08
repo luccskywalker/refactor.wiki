@@ -85,3 +85,46 @@ send();
 **Problema**: Você tem uma variável do tipo boolean que age como uma 'flag' ou chave de controle para múltiplas expressões 'booleanas'.
 
 **Solução**: Ao invés da variável, use `break`, `continue` e `return`.
+
+
+## Substituir Condicionais Aninhadas por Cláusulas Individuais
+
+**Problema**: Você tem um grupo de condicionais aninhadas que faz com que seja difícil entender o fluxo de execução do código.
+```
+getPayAmount(): number {
+  let result: number;
+  if (isDead){
+    result = deadAmount();
+  }
+  else {
+    if (isSeparated){
+      result = separatedAmount();
+    }
+    else {
+      if (isRetired){
+        result = retiredAmount();
+      }
+      else{
+        result = normalPayAmount();
+      }
+    }
+  }
+  return result;
+}
+```
+
+**Solução**: Isole todas as verificações especiais e casos extremos em cláusulas separadas e coloque-as antes das verificações principais.
+```
+getPayAmount(): number {
+  if (isDead){
+    return deadAmount();
+  }
+  if (isSeparated){
+    return separatedAmount();
+  }
+  if (isRetired){
+    return retiredAmount();
+  }
+  return normalPayAmount();
+}
+```
