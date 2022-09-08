@@ -48,15 +48,44 @@ setReadyForSummaries()
 
 ## Parametrize Métodos
 
-**Problema**: Muitos métodos executam ações similares que são diferentes apenas seus valores internos, números ou operações.
+**Problema**: Muitos métodos executam ações similares que são diferentes apenas em seus valores internos, números ou operações.
 
 ```
 fivePercentRaise()
 tenPercentRaise()
 ```
 
-**Solução**: Combine esses métodos usando um aprâmetro que passará o valor necessário. 
+**Solução**: Combine esses métodos usando um parâmetro que passará o valor necessário. 
 
 ```
-rRaise(percentage)
+raise(percentage)
+```
+
+## Substitua Parâmetros por Métodos Explícitos
+
+**Problema**: Um método está dividido em partes, cada qual funcionando sobre o valor de um parâmetro.
+
+```
+ setValue(name: string, value: number): void {
+  if (name.equals("height")) {
+    height = value;
+    return;
+  }
+  if (name.equals("width")) {
+    width = value;
+    return;
+  }
+  
+}
+```
+
+**Solução**: Extraia as partes individuais do método em seus próprios métodos, então chame-os ao invés de chamar o método original. 
+
+```
+setHeight(arg: number): void {
+  height = arg;
+}
+setWidth(arg: number): number {
+  width = arg;
+}
 ```
