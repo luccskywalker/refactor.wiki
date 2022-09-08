@@ -89,3 +89,19 @@ setWidth(arg: number): number {
   width = arg;
 }
 ```
+
+## Preservar um Objeto Inteiro
+
+**Problema**: Você pega vários valores de um mesmo objeto e passa-os como parâmetros para outro método.
+
+```
+let low = daysTempRange.getLow();
+let high = daysTempRange.getHigh();
+let withinPlan = plan.withinRange(low, high);
+```
+
+**Solução**: Ao invés disso, tente passar o objeto inteiro. 
+
+```
+let withinPlan = plan.withinRange(daysTempRange);
+```
