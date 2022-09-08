@@ -3,6 +3,6 @@ Essas técnicas fazem suas chamadas de métodos mais simples e fáceis de entend
 ## Renomear Método
 
 **Problema**: O nome de um método não explica o que ele faz.
-![getsnm()](https://refactoring.guru/images/refactoring/diagrams/Rename%20Method%20-%20Before.png)
+`getsnm()`
 **Solução**: Renomear o método.
-![getSecondName()](https://refactoring.guru/images/refactoring/diagrams/Rename%20Method%20-%20After.png)
+`getSecondName()`
