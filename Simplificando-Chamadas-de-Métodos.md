@@ -9,3 +9,14 @@ Essas técnicas fazem suas chamadas de métodos mais simples e fáceis de entend
 **Solução**: Renomear o método.
 
 `getSecondName()`
+
+
+## Adicionar Parâmetro
+
+**Problema**: Um método não possui dados suficientes para executar determinadas ações.
+
+`getContact()`
+
+**Solução**: Criar um novo parâmetro para passar o dado necessário.
+
+`getContact(Date)`
