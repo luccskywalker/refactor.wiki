@@ -37,11 +37,26 @@ Essas técnicas fazem suas chamadas de métodos mais simples e fáceis de entend
 
 **Problema**: Você tem um método que retorna um valor, mas também muda alguma coisa dentro dele?
 
-`getTotalOutstandingAndReadyForSummaries()`
+`getTotalOutstandingAndSetReadyForSummaries()`
 
 **Solução**: Separe o método em dois métodos separados. Como você deve ter entendido, um deles irá retornar o valor e o outro irá modificar o objeto. 
 
 ```
 getTotalOutstanding()
 setReadyForSummaries()
+```
+
+## Parametrize Métodos
+
+**Problema**: Muitos métodos executam ações similares que são diferentes apenas seus valores internos, números ou operações.
+
+```
+fivePercentRaise()
+tenPercentRaise()
+```
+
+**Solução**: Combine esses métodos usando um aprâmetro que passará o valor necessário. 
+
+```
+rRaise(percentage)
 ```
