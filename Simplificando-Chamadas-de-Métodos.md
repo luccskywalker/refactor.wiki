@@ -3,7 +3,9 @@ Essas técnicas fazem suas chamadas de métodos mais simples e fáceis de entend
 ## Renomear Método
 
 **Problema**: O nome de um método não explica o que ele faz.
+
 `getsnm()`
 
 **Solução**: Renomear o método.
+
 `getSecondName()`
