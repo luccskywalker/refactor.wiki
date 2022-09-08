@@ -207,3 +207,33 @@ let customer = (order.customer != null) ?
 // Use Null-object as if it's normal subclass.
 plan = customer.getPlan();
 ```
+
+## Inserir Declaração
+
+**Problema**: Para que certas partes do código funcionem corretamente, certas condições ou valores precisam ser verdadeiros.
+```
+getExpenseLimit(): number {
+  // Should have either expense limit or
+  // a primary project.
+  return (expenseLimit != NULL_EXPENSE) ?
+    expenseLimit:
+    primaryProject.getMemberExpenseLimit();
+}
+```
+
+**Solução**: Substitua as suposições por declarações mais específicas de verificação.
+```
+getExpenseLimit(): number {
+  // TypeScript and JS doesn't have built-in assertions, so we'll use
+  // good-old console.error(). You can always extract this into a
+  // designated assertion function.
+  if (!(expenseLimit != NULL_EXPENSE ||
+       (typeof primaryProject !== 'undefined' && primaryProject))) {
+      console.error("Assertion failed: getExpenseLimit()");
+  }
+
+  return (expenseLimit != NULL_EXPENSE) ?
+    expenseLimit:
+    primaryProject.getMemberExpenseLimit();
+}
+```
