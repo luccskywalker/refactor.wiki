@@ -87,7 +87,7 @@ send();
 **Solução**: Ao invés da variável, use `break`, `continue` e `return`.
 
 
-## Substituir Condicionais Aninhadas por Cláusulas Individuais
+## Substituir Condicionais Aninhadas por Cláusulas Separadas
 
 **Problema**: Você tem um grupo de condicionais aninhadas que faz com que seja difícil entender o fluxo de execução do código.
 ```
@@ -127,4 +127,51 @@ getPayAmount(): number {
   }
   return normalPayAmount();
 }
+```
+
+## Substituir Condicionais por Polimorfismo
+
+**Problema**: Você tem uma condicional que executa várias ações dependendo do tipo ou das propriedades do objeto.
+```
+class Bird {
+  // ...
+  getSpeed(): number {
+    switch (type) {
+      case EUROPEAN:
+        return getBaseSpeed();
+      case AFRICAN:
+        return getBaseSpeed() - getLoadFactor() * numberOfCoconuts;
+      case NORWEGIAN_BLUE:
+        return (isNailed) ? 0 : getBaseSpeed(voltage);
+    }
+    throw new Error("Should be unreachable");
+  }
+}
+```
+
+**Solução**: Crie subclasses correspondentes correspondentes às partes da condicional. Nelas, crie um método compartilhado e o mova o código de cada parte correspondente da condicional para ele. Em seguida, substitua a condicional pela chamada do método relevante. O resultado é que a implementação adequada será via polimorfismo dependendo da classe do objeto.
+```
+abstract class Bird {
+  // ...
+  abstract getSpeed(): number;
+}
+
+class European extends Bird {
+  getSpeed(): number {
+    return getBaseSpeed();
+  }
+}
+class African extends Bird {
+  getSpeed(): number {
+    return getBaseSpeed() - getLoadFactor() * numberOfCoconuts;
+  }
+}
+class NorwegianBlue extends Bird {
+  getSpeed(): number {
+    return (isNailed) ? 0 : getBaseSpeed(voltage);
+  }
+}
+
+// Somewhere in client code
+let speed = bird.getSpeed();
 ```
