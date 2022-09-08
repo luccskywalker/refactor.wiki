@@ -31,3 +31,17 @@ Essas técnicas fazem suas chamadas de métodos mais simples e fáceis de entend
 **Solução**: Remover o parâmetro inutilizado.
 
 `getContact()`
+
+
+## Separar Busca da Modificação
+
+**Problema**: Você tem um método que retorna um valor, mas também muda alguma coisa dentro dele?
+
+`getTotalOutstandingAndReadyForSummaries()`
+
+**Solução**: Separe o método em dois métodos separados. Como você deve ter entendido, um deles irá retornar o valor e o outro irá modificar o objeto. 
+
+```
+getTotalOutstanding()
+setReadyForSummaries()
+```
